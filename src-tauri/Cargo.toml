@@ -1,6 +1,6 @@
 [package]
 name = "pulse-monitor"
-version = "0.1.0"
+version = "0.1.1"
 description = "A more polished version of Activity Monitor"
 authors = ["Maytid"]
 edition = "2024"
